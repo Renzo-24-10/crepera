@@ -1,0 +1,51 @@
+body{
+    background-image: url(IMG/comida2.png);
+    background-size: cover;
+    
+}
+#logo{
+    text-align: center;
+    padding-top: 10%;
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:white;
+}
+#mision{
+    text-align: center;
+    margin: 0px 250px;
+    font-size: 25px;
+    color: white;
+}
+#menu{
+    margin: 0px 200px;
+}
+#menu ul{
+    display: flex;
+    justify-content:space-around;
+    list-style-type: none;
+}
+#menu ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+#menu ul li a:hover{
+    background-color: #EEDAC7;
+    color: #8B5E3C;
+    border-radius: 20%;
+}
+#redes{
+    text-align: center;
+    font-size: 40px;
+    margin: 20px;
+}
+#redes a{
+    color: black;
+    margin: 50px 10px;
+
+}
+#redes a:hover{
+    background-color: #EEDAC7;
+    color: #8B5E3C;
+    border-radius: 20%;
+}

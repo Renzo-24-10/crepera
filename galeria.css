@@ -1,0 +1,164 @@
+#todo{
+    background-color: #F8BBD0;
+    margin: 20px;
+    height: 1000px;
+
+}
+#cabecera{
+    position: fixed;
+    width: 96%;
+    background-color: beige;
+    z-index: 100;
+    
+}
+#logo{
+    text-align: center;
+    font-size: 30px;
+    font-family: Cambria, Cochin;
+    
+
+}
+#menu ul{
+    display: flex;
+    justify-content:center;
+    list-style-type: none;
+}
+#menu ul li{
+    margin: 0px 50px;
+}
+#menu ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+#menu ul li a:hover{
+    background-color: #EEDAC7;
+    color: #8B5E3C;
+    border-radius: 20%;
+}
+#cuerpo{
+    padding-top: 200px;
+}
+#img{
+    display: flex;
+    flex-wrap: wrap;
+    
+    margin: 0px 100px;
+    justify-content: center;
+    align-items: center;
+}
+.caja1 img{
+    margin: 20px 20px 30px;
+    box-shadow: 5px 5px 15px;
+    width: 250px;
+    height: 230px;
+    filter: grayscale(40%);
+}
+.caja1 img:hover{
+  filter: contrast(1.2) saturate(1.2);
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+.caja1 p{
+    text-align: center;
+    margin-top: 0px;
+}
+.caja2 img{
+    margin: 20px 20px 30px;
+    box-shadow: 5px 5px 15px;
+    width: 250px;
+    height: 230px;
+    filter: grayscale(40%);
+}
+.caja2 img:hover{
+  filter: contrast(1.2) saturate(1.2);
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+.caja2 p{
+    text-align: center;
+    margin-top: 0px;
+}
+.caja3 img{
+    margin: 20px 20px 30px;
+    box-shadow: 5px 5px 15px;
+    width: 250px;
+    height: 230px;
+    filter: grayscale(40%);
+}
+.caja3 img:hover{
+  filter: contrast(1.2) saturate(1.2);
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+.caja3 p{
+    text-align: center;
+    margin-top: 0px;
+}
+.caja4 img{
+    margin: 20px 20px 30px;
+    box-shadow: 5px 5px 15px;
+    width: 250px;
+    height: 230px;
+     filter: grayscale(40%);
+}
+.caja4 img:hover{
+  filter: contrast(1.2) saturate(1.2);
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+.caja4 p{
+    text-align: center;
+    margin-top: 0px;
+}
+.caja5 img{
+    margin: 20px 20px 30px;
+    box-shadow: 5px 5px 15px;
+    width: 250px;
+    height: 230px;
+    filter: grayscale(40%);
+}
+.caja5 img:hover{
+  filter: contrast(1.2) saturate(1.2);
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+.caja5 p{
+    text-align: center;
+    margin-top: 0px;
+}
+.caja6 img{
+    margin: 20px 20px 30px;
+    box-shadow: 5px 5px 15px;
+    width: 250px;
+    height: 230px;
+    filter: grayscale(40%);
+}
+.caja6 img:hover{
+  filter: contrast(1.2) saturate(1.2);
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+.caja6 p{
+    text-align: center;
+    margin-top: 0px;
+}
+#redes{
+    text-align: center;
+    font-size: 40px;
+    margin: 40px;
+}
+#redes a{
+    color: black;
+}
+#redes a:hover{
+    background-color: #EEDAC7;
+    color: #8B5E3C;
+    border-radius: 20%;
+}
+
+
+
+
+    
+

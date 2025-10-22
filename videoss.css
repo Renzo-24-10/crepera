@@ -1,0 +1,103 @@
+#todo{
+    background-color: #F8BBD0;
+    margin: 20px;
+    height: 2300px;
+    border: 1px solid;
+
+}
+#cabecera{
+    position: fixed;
+    width: 96%;
+    background-color: beige;
+    z-index: 100;
+    
+}
+#logo{
+    text-align: center;
+    font-size: 30px;
+    font-family: Cambria, Cochin;
+    
+
+}
+#menu ul{
+    display: flex;
+    justify-content:center;
+    list-style-type: none;
+}
+#menu ul li{
+    margin: 0px 50px;
+}
+#menu ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+#menu ul li a:hover{
+    background-color: #EEDAC7;
+    color: #8B5E3C;
+    border-radius: 20%;
+}
+#cuerpo{
+    padding-top: 200px;
+}
+#cuadro1{
+    border: 1px solid;
+}
+#titulo h2{
+    text-align: center;
+    margin-top: 30px;
+}
+#primero p{
+    text-align: center;
+    margin: 0px 200px 40px;
+    font-size: 20px;
+}
+#video1{
+    padding: 10px;
+    margin: 10px;
+    position: relative;
+    padding-bottom: 56.25%;
+}
+#video1 iframe{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+}
+#segundo p{
+    text-align: center;
+    margin: 40px 200px;
+    font-size: 20px;
+}
+#video2{
+    padding: 10px;
+    margin: 10px;
+    position: relative;
+    padding-bottom: 56.25%;
+}
+#video2 iframe{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+}
+#tercero p{
+    text-align: center;
+    margin: 40px 200px;
+    font-size: 20px;
+}
+#redes{
+    text-align: center;
+    font-size: 40px;
+    margin: 40px;
+}
+#redes a{
+    color: black;
+}
+#redes a:hover{
+    background-color: #EEDAC7;
+    color: #8B5E3C;
+    border-radius: 20%;
+}
